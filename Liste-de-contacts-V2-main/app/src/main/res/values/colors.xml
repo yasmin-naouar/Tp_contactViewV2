@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Primary Colors (Modern Indigo) -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#4338CA</color>
+    <color name="primary_light">#EEF2FF</color>
+    <color name="accent">#6366F1</color>
+
+    <!-- Action Colors -->
+    <color name="call_green">#10B981</color>
+    <color name="call_green_dark">#059669</color>
+    <color name="email_blue">#3B82F6</color>
+    <color name="email_blue_dark">#2563EB</color>
+    <color name="photo_action">#6366F1</color>
+    <color name="save_button">#4F46E5</color>
+    <color name="cancel_button">#64748B</color>
+    <color name="delete_red">#EF4444</color>
+
+    <!-- Backgrounds & Surfaces -->
+    <color name="fond_ecran">#F8FAFC</color>
+    <color name="fond_carte">#FFFFFF</color>
+    <color name="surface_variant">#F1F5F9</color>
+    <color name="card_stroke">#E2E8F0</color>
+
+    <!-- Typography Colors -->
+    <color name="texte_principal">#0F172A</color>
+    <color name="texte_secondaire">#64748B</color>
+    <color name="texte_tertiaire">#94A3B8</color>
+</resources>
