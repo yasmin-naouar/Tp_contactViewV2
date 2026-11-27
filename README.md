@@ -68,4 +68,4 @@ Liste-de-contacts-V2/
 
 ## 👨‍💻 Auteur
 - **naouar yasmine**
-- Dépôt : [https://github.com/ADEM2005373/Liste-de-contacts-V2](https://github.com/yasmine-naouar/Liste-de-contacts-V2)
+- Dépôt : [https://github.com/yasmin-naouar/Liste-de-contacts-V2](https://github.com/yasmin-naouar/Liste-de-contacts-V2)
